@@ -1,1 +1,1 @@
-Migrated to <a href="https://codeberg.org/yjan">codeberg.org/yjan</a>
+My projects are hosted at <a href="https://git.yousefjan.com/">git.yousefjan.com</a>
